@@ -1,2 +1,2 @@
-untuk folder ini menggunakan branch karsajobs 
+untuk folder ini menggunakan branch karsajobs 2
 https://github.com/RakaFDe/a433-microservices/tree/karsajobs
